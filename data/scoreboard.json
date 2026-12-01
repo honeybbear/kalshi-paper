@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T22:45:01Z",
+  "updated_at": "2026-12-01T11:15:18Z",
   "fee_edge_cents": 4,
   "note": "DEMONSTRATION, not a signal. No money is involved. Small samples are noise. The 946-window backtest is the real grade: the fair-value model lost -$1.44 over 270 trades (t=-0.21). This board exists so you can watch the model, not to find an edge.",
   "n_picks": 913,
@@ -8,6 +8,26 @@
   "win_rate": 0.3527,
   "pnl_cents": -416.9,
   "recent": [
+    {
+      "coin": "BNB",
+      "ticker": "KXBNB15M-26DEC010630-30",
+      "lean": "no_lean",
+      "model_p": 0.4499,
+      "market_mid_cents": 49.0,
+      "outcome": null,
+      "pnl_cents": null,
+      "recorded_at": "2026-12-01T11:15:18Z"
+    },
+    {
+      "coin": "SOL",
+      "ticker": "KXSOL15M-26DEC010630-30",
+      "lean": "no_lean",
+      "model_p": 0.4526,
+      "market_mid_cents": 48.5,
+      "outcome": null,
+      "pnl_cents": null,
+      "recorded_at": "2026-12-01T11:15:18Z"
+    },
     {
       "coin": "ZEC",
       "ticker": "KXZEC15M-26NOV300430-30",
@@ -186,26 +206,6 @@
       "market_mid_cents": 46.5,
       "outcome": "na",
       "pnl_cents": null,
-      "recorded_at": "2026-11-29T18:49:02Z"
-    },
-    {
-      "coin": "SOL",
-      "ticker": "KXSOL15M-26NOV291400-00",
-      "lean": "over",
-      "model_p": 0.6607,
-      "market_mid_cents": 51.0,
-      "outcome": "win",
-      "pnl_cents": 46.0,
-      "recorded_at": "2026-11-29T18:49:02Z"
-    },
-    {
-      "coin": "ETH",
-      "ticker": "KXETH15M-26NOV291400-00",
-      "lean": "over",
-      "model_p": 0.4886,
-      "market_mid_cents": 40.0,
-      "outcome": "win",
-      "pnl_cents": 57.0,
       "recorded_at": "2026-11-29T18:49:02Z"
     }
   ]

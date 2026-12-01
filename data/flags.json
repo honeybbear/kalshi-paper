@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-30T22:44:51Z",
+  "generated_at_utc": "2026-12-01T11:15:10Z",
   "source": "Kalshi public trade API (no auth), Coinbase Exchange spot (model input)",
   "model_note": "Fair-value model P(up)=Phi(ln(S/target)/(sigma*sqrt(tau))), zero drift; sigma frozen from Oct-2026 research. That model LOST money in testing (270 trades, -$1.44, t=-0.21). Shown for observation only, not a recommendation.",
   "detection_note": "Flags are observations only. The underlying model failed its pre-registered profitability test; flags are not recommendations and must not be presented as an edge.",
@@ -14,7 +14,7 @@
       "open_windows": 1
     },
     "KXXRP15M": {
-      "open_windows": 1
+      "open_windows": 2
     },
     "KXDOGE15M": {
       "open_windows": 1
@@ -32,20 +32,5 @@
       "open_windows": 1
     }
   },
-  "flags": [
-    {
-      "ticker": "KXETH15M-26NOV301745-45",
-      "series": "KXETH15M",
-      "coin": "ETH",
-      "observed_at_utc": "2026-11-30T22:44:51Z",
-      "seconds_remaining": 8,
-      "target_price": 1651.78,
-      "spot_ref": 1651.74,
-      "market_mid_cents": 1.5,
-      "model_fair_cents": 45.4,
-      "type": "final_minutes_dislocation",
-      "dislocation_cents": -43.9,
-      "observation": "Market mid differs from model by -43.9c in the final 3 minutes. Detection only."
-    }
-  ]
+  "flags": []
 }
