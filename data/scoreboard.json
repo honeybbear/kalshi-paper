@@ -1,21 +1,91 @@
 {
-  "updated_at": "2026-12-07T09:41:43Z",
+  "updated_at": "2026-12-07T23:19:23Z",
   "fee_edge_cents": 4,
   "note": "DEMONSTRATION, not a signal. No money is involved. Small samples are noise. The 946-window backtest is the real grade: the fair-value model lost -$1.44 over 270 trades (t=-0.21). This board exists so you can watch the model, not to find an edge.",
-  "n_picks": 968,
-  "n_settled": 965,
-  "wins": 359,
-  "win_rate": 0.372,
-  "pnl_cents": -387.8,
+  "n_picks": 973,
+  "n_settled": 968,
+  "wins": 362,
+  "win_rate": 0.374,
+  "pnl_cents": -342.1,
   "recent": [
+    {
+      "coin": "ZEC",
+      "ticker": "KXZEC15M-26DEC071830-30",
+      "lean": "over",
+      "model_p": 0.7738,
+      "market_mid_cents": 70.5,
+      "outcome": null,
+      "pnl_cents": null,
+      "recorded_at": "2026-12-07T23:19:23Z"
+    },
+    {
+      "coin": "BNB",
+      "ticker": "KXBNB15M-26DEC071830-30",
+      "lean": "under",
+      "model_p": 0.7103,
+      "market_mid_cents": 85.5,
+      "outcome": null,
+      "pnl_cents": null,
+      "recorded_at": "2026-12-07T23:19:23Z"
+    },
+    {
+      "coin": "DOGE",
+      "ticker": "KXDOGE15M-26DEC071830-30",
+      "lean": "under",
+      "model_p": 0.6469,
+      "market_mid_cents": 75.5,
+      "outcome": null,
+      "pnl_cents": null,
+      "recorded_at": "2026-12-07T23:19:23Z"
+    },
+    {
+      "coin": "XRP",
+      "ticker": "KXXRP15M-26DEC071830-30",
+      "lean": "under",
+      "model_p": 0.6657,
+      "market_mid_cents": 74.5,
+      "outcome": null,
+      "pnl_cents": null,
+      "recorded_at": "2026-12-07T23:19:23Z"
+    },
+    {
+      "coin": "SOL",
+      "ticker": "KXSOL15M-26DEC071830-30",
+      "lean": "no_lean",
+      "model_p": 0.8453,
+      "market_mid_cents": 83.5,
+      "outcome": null,
+      "pnl_cents": null,
+      "recorded_at": "2026-12-07T23:19:23Z"
+    },
+    {
+      "coin": "ETH",
+      "ticker": "KXETH15M-26DEC071830-30",
+      "lean": "no_lean",
+      "model_p": 0.7755,
+      "market_mid_cents": 77.5,
+      "outcome": null,
+      "pnl_cents": null,
+      "recorded_at": "2026-12-07T23:19:23Z"
+    },
+    {
+      "coin": "BTC",
+      "ticker": "KXBTC15M-26DEC071830-30",
+      "lean": "over",
+      "model_p": 0.9018,
+      "market_mid_cents": 72.5,
+      "outcome": null,
+      "pnl_cents": null,
+      "recorded_at": "2026-12-07T23:19:23Z"
+    },
     {
       "coin": "ZEC",
       "ticker": "KXZEC15M-26DEC070445-45",
       "lean": "over",
       "model_p": 1.0,
       "market_mid_cents": 94.1,
-      "outcome": null,
-      "pnl_cents": null,
+      "outcome": "win",
+      "pnl_cents": 4.7,
       "recorded_at": "2026-12-07T09:41:43Z"
     },
     {
@@ -24,7 +94,7 @@
       "lean": "no_lean",
       "model_p": 0.0028,
       "market_mid_cents": 3.6,
-      "outcome": null,
+      "outcome": "na",
       "pnl_cents": null,
       "recorded_at": "2026-12-07T09:41:43Z"
     },
@@ -34,7 +104,7 @@
       "lean": "no_lean",
       "model_p": 0.0885,
       "market_mid_cents": 12.5,
-      "outcome": null,
+      "outcome": "na",
       "pnl_cents": null,
       "recorded_at": "2026-12-07T09:41:43Z"
     },
@@ -44,8 +114,8 @@
       "lean": "over",
       "model_p": 0.924,
       "market_mid_cents": 73.5,
-      "outcome": null,
-      "pnl_cents": null,
+      "outcome": "win",
+      "pnl_cents": 24.0,
       "recorded_at": "2026-12-07T09:41:43Z"
     },
     {
@@ -54,7 +124,7 @@
       "lean": "no_lean",
       "model_p": 0.9945,
       "market_mid_cents": 95.6,
-      "outcome": null,
+      "outcome": "na",
       "pnl_cents": null,
       "recorded_at": "2026-12-07T09:41:43Z"
     },
@@ -64,8 +134,8 @@
       "lean": "under",
       "model_p": 0.0109,
       "market_mid_cents": 19.5,
-      "outcome": null,
-      "pnl_cents": null,
+      "outcome": "win",
+      "pnl_cents": 17.0,
       "recorded_at": "2026-12-07T09:41:43Z"
     },
     {
@@ -74,7 +144,7 @@
       "lean": "no_lean",
       "model_p": 0.0,
       "market_mid_cents": 2.6,
-      "outcome": null,
+      "outcome": "na",
       "pnl_cents": null,
       "recorded_at": "2026-12-07T09:41:43Z"
     },
@@ -137,76 +207,6 @@
       "outcome": "win",
       "pnl_cents": 40.0,
       "recorded_at": "2026-12-06T18:57:01Z"
-    },
-    {
-      "coin": "ETH",
-      "ticker": "KXETH15M-26DEC061400-00",
-      "lean": "under",
-      "model_p": 0.0096,
-      "market_mid_cents": 14.5,
-      "outcome": "win",
-      "pnl_cents": 13.0,
-      "recorded_at": "2026-12-06T18:57:01Z"
-    },
-    {
-      "coin": "BTC",
-      "ticker": "KXBTC15M-26DEC061400-00",
-      "lean": "under",
-      "model_p": 0.0131,
-      "market_mid_cents": 18.5,
-      "outcome": "win",
-      "pnl_cents": 16.0,
-      "recorded_at": "2026-12-06T18:57:01Z"
-    },
-    {
-      "coin": "ZEC",
-      "ticker": "KXZEC15M-26DEC060600-00",
-      "lean": "over",
-      "model_p": 0.991,
-      "market_mid_cents": 86.5,
-      "outcome": "win",
-      "pnl_cents": 12.0,
-      "recorded_at": "2026-12-06T10:52:20Z"
-    },
-    {
-      "coin": "BNB",
-      "ticker": "KXBNB15M-26DEC060600-00",
-      "lean": "over",
-      "model_p": 0.916,
-      "market_mid_cents": 86.5,
-      "outcome": "win",
-      "pnl_cents": 12.0,
-      "recorded_at": "2026-12-06T10:52:20Z"
-    },
-    {
-      "coin": "DOGE",
-      "ticker": "KXDOGE15M-26DEC060600-00",
-      "lean": "over",
-      "model_p": 0.9526,
-      "market_mid_cents": 80.5,
-      "outcome": "win",
-      "pnl_cents": 17.0,
-      "recorded_at": "2026-12-06T10:52:20Z"
-    },
-    {
-      "coin": "XRP",
-      "ticker": "KXXRP15M-26DEC060600-00",
-      "lean": "over",
-      "model_p": 0.7881,
-      "market_mid_cents": 62.5,
-      "outcome": "loss",
-      "pnl_cents": -65.0,
-      "recorded_at": "2026-12-06T10:52:20Z"
-    },
-    {
-      "coin": "SOL",
-      "ticker": "KXSOL15M-26DEC060600-00",
-      "lean": "over",
-      "model_p": 0.876,
-      "market_mid_cents": 77.5,
-      "outcome": "win",
-      "pnl_cents": 20.0,
-      "recorded_at": "2026-12-06T10:52:20Z"
     }
   ]
 }

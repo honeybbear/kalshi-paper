@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-07T09:41:25Z",
+  "generated_at_utc": "2026-12-07T23:19:05Z",
   "refresh_cadence": "GitHub Actions every 5 minutes; countdowns tick client-side",
   "caveat": "Prices can be up to ~5 minutes stale. Paper trades execute at the displayed ask; real markets move. FAKE MONEY ONLY.",
   "model_note": "Fair-value model P(up)=Phi(ln(S/target)/(sigma*sqrt(tau))), zero drift; sigma frozen from Oct-2026 research. That model LOST money in testing (270 trades, -$1.44, t=-0.21). Shown for observation only, not a recommendation.",
@@ -8,173 +8,173 @@
     {
       "coin": "BTC",
       "series": "KXBTC15M",
-      "ticker": "KXBTC15M-26DEC070445-45",
+      "ticker": "KXBTC15M-26DEC071830-30",
       "available": true,
-      "target_price": 48373.11,
-      "yes_bid_cents": 2.6,
-      "yes_ask_cents": 2.7,
-      "no_bid_cents": 97.3,
-      "no_ask_cents": 97.4,
-      "last_cents": 2.6,
-      "mid_cents": 2.6,
-      "volume": "1897018.29",
-      "open_time_utc": "2026-12-07T09:30:00Z",
-      "close_time_utc": "2026-12-07T09:45:00Z",
-      "spot_ref": 48191.27,
-      "model_fair_cents": 0.0,
+      "target_price": 47801.57,
+      "yes_bid_cents": 72.0,
+      "yes_ask_cents": 73.0,
+      "no_bid_cents": 27.0,
+      "no_ask_cents": 28.0,
+      "last_cents": 73.0,
+      "mid_cents": 72.5,
+      "volume": "1612729.31",
+      "open_time_utc": "2026-12-07T23:15:00Z",
+      "close_time_utc": "2026-12-07T23:30:00Z",
+      "spot_ref": 47953.34,
+      "model_fair_cents": 98.1,
       "model_sigma_15m": 0.0018,
-      "dislocation_cents": 2.6,
-      "taker_fee_at_ask_cents": 1.0,
-      "taker_fee_at_noask_cents": 1.0
+      "dislocation_cents": -25.6,
+      "taker_fee_at_ask_cents": 2.0,
+      "taker_fee_at_noask_cents": 2.0
     },
     {
       "coin": "ETH",
       "series": "KXETH15M",
-      "ticker": "KXETH15M-26DEC070445-45",
+      "ticker": "KXETH15M-26DEC071830-30",
       "available": true,
-      "target_price": 1511.59,
-      "yes_bid_cents": 19.0,
-      "yes_ask_cents": 20.0,
-      "no_bid_cents": 80.0,
-      "no_ask_cents": 81.0,
-      "last_cents": 20.0,
-      "mid_cents": 19.5,
-      "volume": "175394.57",
-      "open_time_utc": "2026-12-07T09:30:00Z",
-      "close_time_utc": "2026-12-07T09:45:00Z",
-      "spot_ref": 1507.2,
-      "model_fair_cents": 0.3,
+      "target_price": 1455.74,
+      "yes_bid_cents": 77.0,
+      "yes_ask_cents": 78.0,
+      "no_bid_cents": 22.0,
+      "no_ask_cents": 23.0,
+      "last_cents": 78.0,
+      "mid_cents": 77.5,
+      "volume": "67996.77",
+      "open_time_utc": "2026-12-07T23:15:00Z",
+      "close_time_utc": "2026-12-07T23:30:00Z",
+      "spot_ref": 1459.39,
+      "model_fair_cents": 90.9,
       "model_sigma_15m": 0.0022,
-      "dislocation_cents": 19.2,
+      "dislocation_cents": -13.4,
       "taker_fee_at_ask_cents": 2.0,
       "taker_fee_at_noask_cents": 2.0
     },
     {
       "coin": "SOL",
       "series": "KXSOL15M",
-      "ticker": "KXSOL15M-26DEC070445-45",
+      "ticker": "KXSOL15M-26DEC071830-30",
       "available": true,
-      "target_price": 62.661,
-      "yes_bid_cents": 95.3,
-      "yes_ask_cents": 95.9,
-      "no_bid_cents": 4.1,
-      "no_ask_cents": 4.7,
-      "last_cents": 95.4,
-      "mid_cents": 95.6,
-      "volume": "75917.81",
-      "open_time_utc": "2026-12-07T09:30:00Z",
-      "close_time_utc": "2026-12-07T09:45:00Z",
-      "spot_ref": 62.84,
-      "model_fair_cents": 98.2,
+      "target_price": 59.3977,
+      "yes_bid_cents": 83.0,
+      "yes_ask_cents": 84.0,
+      "no_bid_cents": 16.0,
+      "no_ask_cents": 17.0,
+      "last_cents": 83.0,
+      "mid_cents": 83.5,
+      "volume": "49432.47",
+      "open_time_utc": "2026-12-07T23:15:00Z",
+      "close_time_utc": "2026-12-07T23:30:00Z",
+      "spot_ref": 59.64,
+      "model_fair_cents": 95.6,
       "model_sigma_15m": 0.0028,
-      "dislocation_cents": -2.6,
+      "dislocation_cents": -12.1,
       "taker_fee_at_ask_cents": 1.0,
       "taker_fee_at_noask_cents": 1.0
     },
     {
       "coin": "XRP",
       "series": "KXXRP15M",
-      "ticker": "KXXRP15M-26DEC070445-45",
+      "ticker": "KXXRP15M-26DEC071830-30",
       "available": true,
-      "target_price": 0.8093,
-      "yes_bid_cents": 80.0,
-      "yes_ask_cents": 82.0,
-      "no_bid_cents": 18.0,
-      "no_ask_cents": 20.0,
-      "last_cents": 80.0,
-      "mid_cents": 81.0,
-      "volume": "57086.66",
-      "open_time_utc": "2026-12-07T09:30:00Z",
-      "close_time_utc": "2026-12-07T09:45:00Z",
-      "spot_ref": 0.8102,
-      "model_fair_cents": 74.2,
+      "target_price": 0.793,
+      "yes_bid_cents": 74.0,
+      "yes_ask_cents": 75.0,
+      "no_bid_cents": 25.0,
+      "no_ask_cents": 26.0,
+      "last_cents": 75.0,
+      "mid_cents": 74.5,
+      "volume": "36277.73",
+      "open_time_utc": "2026-12-07T23:15:00Z",
+      "close_time_utc": "2026-12-07T23:30:00Z",
+      "spot_ref": 0.7949,
+      "model_fair_cents": 78.9,
       "model_sigma_15m": 0.0035,
-      "dislocation_cents": 6.8,
+      "dislocation_cents": -4.4,
       "taker_fee_at_ask_cents": 2.0,
       "taker_fee_at_noask_cents": 2.0
     },
     {
       "coin": "DOGE",
       "series": "KXDOGE15M",
-      "ticker": "KXDOGE15M-26DEC070445-45",
+      "ticker": "KXDOGE15M-26DEC071830-30",
       "available": true,
-      "target_price": 0.050491,
-      "yes_bid_cents": 12.0,
-      "yes_ask_cents": 13.0,
-      "no_bid_cents": 87.0,
-      "no_ask_cents": 88.0,
-      "last_cents": 10.0,
-      "mid_cents": 12.5,
-      "volume": "29151.12",
-      "open_time_utc": "2026-12-07T09:30:00Z",
-      "close_time_utc": "2026-12-07T09:45:00Z",
-      "spot_ref": 0.05035,
-      "model_fair_cents": 6.6,
+      "target_price": 0.048951,
+      "yes_bid_cents": 75.0,
+      "yes_ask_cents": 76.0,
+      "no_bid_cents": 24.0,
+      "no_ask_cents": 25.0,
+      "last_cents": 77.0,
+      "mid_cents": 75.5,
+      "volume": "16471.83",
+      "open_time_utc": "2026-12-07T23:15:00Z",
+      "close_time_utc": "2026-12-07T23:30:00Z",
+      "spot_ref": 0.04908,
+      "model_fair_cents": 79.2,
       "model_sigma_15m": 0.0038,
-      "dislocation_cents": 5.9,
-      "taker_fee_at_ask_cents": 1.0,
-      "taker_fee_at_noask_cents": 1.0
+      "dislocation_cents": -3.7,
+      "taker_fee_at_ask_cents": 2.0,
+      "taker_fee_at_noask_cents": 2.0
     },
     {
       "coin": "BNB",
       "series": "KXBNB15M",
-      "ticker": "KXBNB15M-26DEC070445-45",
+      "ticker": "KXBNB15M-26DEC071830-30",
       "available": true,
-      "target_price": 466.55,
-      "yes_bid_cents": 3.3,
-      "yes_ask_cents": 3.8,
-      "no_bid_cents": 96.2,
-      "no_ask_cents": 96.7,
-      "last_cents": 3.1,
-      "mid_cents": 3.6,
-      "volume": "7563.23",
-      "open_time_utc": "2026-12-07T09:30:00Z",
-      "close_time_utc": "2026-12-07T09:45:00Z",
-      "spot_ref": 464.61,
-      "model_fair_cents": 0.1,
+      "target_price": 452.62,
+      "yes_bid_cents": 85.0,
+      "yes_ask_cents": 86.0,
+      "no_bid_cents": 14.0,
+      "no_ask_cents": 15.0,
+      "last_cents": 83.0,
+      "mid_cents": 85.5,
+      "volume": "7401.16",
+      "open_time_utc": "2026-12-07T23:15:00Z",
+      "close_time_utc": "2026-12-07T23:30:00Z",
+      "spot_ref": 453.67,
+      "model_fair_cents": 84.3,
       "model_sigma_15m": 0.0027,
-      "dislocation_cents": 3.5,
+      "dislocation_cents": 1.2,
       "taker_fee_at_ask_cents": 1.0,
       "taker_fee_at_noask_cents": 1.0
     },
     {
       "coin": "ZEC",
       "series": "KXZEC15M",
-      "ticker": "KXZEC15M-26DEC070445-45",
+      "ticker": "KXZEC15M-26DEC071830-30",
       "available": true,
-      "target_price": 820.4436,
-      "yes_bid_cents": 93.9,
-      "yes_ask_cents": 94.3,
-      "no_bid_cents": 5.7,
-      "no_ask_cents": 6.1,
-      "last_cents": 94.3,
-      "mid_cents": 94.1,
-      "volume": "21854.68",
-      "open_time_utc": "2026-12-07T09:30:00Z",
-      "close_time_utc": "2026-12-07T09:45:00Z",
-      "spot_ref": 826.97,
-      "model_fair_cents": 100.0,
+      "target_price": 749.2789,
+      "yes_bid_cents": 77.0,
+      "yes_ask_cents": 78.0,
+      "no_bid_cents": 22.0,
+      "no_ask_cents": 23.0,
+      "last_cents": 78.0,
+      "mid_cents": 77.5,
+      "volume": "15270.27",
+      "open_time_utc": "2026-12-07T23:15:00Z",
+      "close_time_utc": "2026-12-07T23:30:00Z",
+      "spot_ref": 752.11,
+      "model_fair_cents": 83.2,
       "model_sigma_15m": 0.0046,
-      "dislocation_cents": -5.9,
-      "taker_fee_at_ask_cents": 1.0,
-      "taker_fee_at_noask_cents": 1.0
+      "dislocation_cents": -5.7,
+      "taker_fee_at_ask_cents": 2.0,
+      "taker_fee_at_noask_cents": 2.0
     },
     {
       "coin": "NEAR",
       "series": "KXNEAR15M",
-      "ticker": "KXNEAR15M-26DEC070445-45",
+      "ticker": "KXNEAR15M-26DEC071830-30",
       "available": true,
-      "target_price": 2.8562,
-      "yes_bid_cents": 36.0,
-      "yes_ask_cents": 38.0,
-      "no_bid_cents": 62.0,
-      "no_ask_cents": 64.0,
-      "last_cents": 36.0,
-      "mid_cents": 37.0,
-      "volume": "23604.13",
-      "open_time_utc": "2026-12-07T09:30:00Z",
-      "close_time_utc": "2026-12-07T09:45:00Z",
-      "spot_ref": 2.8512,
+      "target_price": 2.9131,
+      "yes_bid_cents": 67.0,
+      "yes_ask_cents": 68.0,
+      "no_bid_cents": 32.0,
+      "no_ask_cents": 33.0,
+      "last_cents": 67.0,
+      "mid_cents": 67.5,
+      "volume": "7021.26",
+      "open_time_utc": "2026-12-07T23:15:00Z",
+      "close_time_utc": "2026-12-07T23:30:00Z",
+      "spot_ref": 2.9168,
       "model_fair_cents": null,
       "model_sigma_15m": null,
       "dislocation_cents": null,
@@ -184,24 +184,24 @@
     {
       "coin": "HYPE",
       "series": "KXHYPE15M",
-      "ticker": "KXHYPE15M-26DEC070445-45",
+      "ticker": "KXHYPE15M-26DEC071830-30",
       "available": true,
-      "target_price": 62.0517,
-      "yes_bid_cents": 1.3,
-      "yes_ask_cents": 1.4,
-      "no_bid_cents": 98.6,
-      "no_ask_cents": 98.7,
-      "last_cents": 1.3,
-      "mid_cents": 1.4,
-      "volume": "16820.61",
-      "open_time_utc": "2026-12-07T09:30:00Z",
-      "close_time_utc": "2026-12-07T09:45:00Z",
-      "spot_ref": 61.75,
+      "target_price": 58.2648,
+      "yes_bid_cents": 73.0,
+      "yes_ask_cents": 74.0,
+      "no_bid_cents": 26.0,
+      "no_ask_cents": 27.0,
+      "last_cents": 71.0,
+      "mid_cents": 73.5,
+      "volume": "9482.82",
+      "open_time_utc": "2026-12-07T23:15:00Z",
+      "close_time_utc": "2026-12-07T23:30:00Z",
+      "spot_ref": 58.32,
       "model_fair_cents": null,
       "model_sigma_15m": null,
       "dislocation_cents": null,
-      "taker_fee_at_ask_cents": 1.0,
-      "taker_fee_at_noask_cents": 1.0
+      "taker_fee_at_ask_cents": 2.0,
+      "taker_fee_at_noask_cents": 2.0
     },
     {
       "coin": "SHIB",
@@ -213,651 +213,651 @@
   "settled": [
     {
       "series": "KXBTC15M",
-      "ticker": "KXBTC15M-26DEC070430-30",
-      "result": "no",
-      "close_time_utc": "2026-12-07T09:30:00Z"
+      "ticker": "KXBTC15M-26DEC071815-15",
+      "result": "yes",
+      "close_time_utc": "2026-12-07T23:15:00Z"
     },
     {
       "series": "KXBTC15M",
-      "ticker": "KXBTC15M-26DEC070415-15",
-      "result": "yes",
-      "close_time_utc": "2026-12-07T09:15:00Z"
+      "ticker": "KXBTC15M-26DEC071800-00",
+      "result": "no",
+      "close_time_utc": "2026-12-07T23:00:00Z"
     },
     {
       "series": "KXBTC15M",
-      "ticker": "KXBTC15M-26DEC070400-00",
+      "ticker": "KXBTC15M-26DEC071745-45",
       "result": "yes",
-      "close_time_utc": "2026-12-07T09:00:00Z"
+      "close_time_utc": "2026-12-07T22:45:00Z"
     },
     {
       "series": "KXBTC15M",
-      "ticker": "KXBTC15M-26DEC070345-45",
+      "ticker": "KXBTC15M-26DEC071730-30",
       "result": "yes",
-      "close_time_utc": "2026-12-07T08:45:00Z"
+      "close_time_utc": "2026-12-07T22:30:00Z"
     },
     {
       "series": "KXBTC15M",
-      "ticker": "KXBTC15M-26DEC070330-30",
-      "result": "yes",
-      "close_time_utc": "2026-12-07T08:30:00Z"
+      "ticker": "KXBTC15M-26DEC071715-15",
+      "result": "no",
+      "close_time_utc": "2026-12-07T22:15:00Z"
     },
     {
       "series": "KXBTC15M",
-      "ticker": "KXBTC15M-26DEC070315-15",
+      "ticker": "KXBTC15M-26DEC071700-00",
       "result": "yes",
-      "close_time_utc": "2026-12-07T08:15:00Z"
+      "close_time_utc": "2026-12-07T22:00:00Z"
     },
     {
       "series": "KXBTC15M",
-      "ticker": "KXBTC15M-26DEC070300-00",
-      "result": "yes",
-      "close_time_utc": "2026-12-07T08:00:00Z"
+      "ticker": "KXBTC15M-26DEC071645-45",
+      "result": "no",
+      "close_time_utc": "2026-12-07T21:45:00Z"
     },
     {
       "series": "KXBTC15M",
-      "ticker": "KXBTC15M-26DEC070245-45",
-      "result": "no",
-      "close_time_utc": "2026-12-07T07:45:00Z"
+      "ticker": "KXBTC15M-26DEC071630-30",
+      "result": "yes",
+      "close_time_utc": "2026-12-07T21:30:00Z"
     },
     {
       "series": "KXBTC15M",
-      "ticker": "KXBTC15M-26DEC070230-30",
-      "result": "yes",
-      "close_time_utc": "2026-12-07T07:30:00Z"
+      "ticker": "KXBTC15M-26DEC071615-15",
+      "result": "no",
+      "close_time_utc": "2026-12-07T21:15:00Z"
     },
     {
       "series": "KXBTC15M",
-      "ticker": "KXBTC15M-26DEC070215-15",
+      "ticker": "KXBTC15M-26DEC071600-00",
       "result": "yes",
-      "close_time_utc": "2026-12-07T07:15:00Z"
+      "close_time_utc": "2026-12-07T21:00:00Z"
     },
     {
       "series": "KXBTC15M",
-      "ticker": "KXBTC15M-26DEC070200-00",
+      "ticker": "KXBTC15M-26DEC071545-45",
       "result": "no",
-      "close_time_utc": "2026-12-07T07:00:00Z"
+      "close_time_utc": "2026-12-07T20:45:00Z"
     },
     {
       "series": "KXBTC15M",
-      "ticker": "KXBTC15M-26DEC070145-45",
+      "ticker": "KXBTC15M-26DEC071530-30",
       "result": "yes",
-      "close_time_utc": "2026-12-07T06:45:00Z"
+      "close_time_utc": "2026-12-07T20:30:00Z"
     },
     {
       "series": "KXETH15M",
-      "ticker": "KXETH15M-26DEC070430-30",
-      "result": "no",
-      "close_time_utc": "2026-12-07T09:30:00Z"
+      "ticker": "KXETH15M-26DEC071815-15",
+      "result": "yes",
+      "close_time_utc": "2026-12-07T23:15:00Z"
     },
     {
       "series": "KXETH15M",
-      "ticker": "KXETH15M-26DEC070415-15",
-      "result": "yes",
-      "close_time_utc": "2026-12-07T09:15:00Z"
+      "ticker": "KXETH15M-26DEC071800-00",
+      "result": "no",
+      "close_time_utc": "2026-12-07T23:00:00Z"
     },
     {
       "series": "KXETH15M",
-      "ticker": "KXETH15M-26DEC070400-00",
+      "ticker": "KXETH15M-26DEC071745-45",
       "result": "yes",
-      "close_time_utc": "2026-12-07T09:00:00Z"
+      "close_time_utc": "2026-12-07T22:45:00Z"
     },
     {
       "series": "KXETH15M",
-      "ticker": "KXETH15M-26DEC070345-45",
-      "result": "no",
-      "close_time_utc": "2026-12-07T08:45:00Z"
+      "ticker": "KXETH15M-26DEC071730-30",
+      "result": "yes",
+      "close_time_utc": "2026-12-07T22:30:00Z"
     },
     {
       "series": "KXETH15M",
-      "ticker": "KXETH15M-26DEC070330-30",
+      "ticker": "KXETH15M-26DEC071715-15",
       "result": "yes",
-      "close_time_utc": "2026-12-07T08:30:00Z"
+      "close_time_utc": "2026-12-07T22:15:00Z"
     },
     {
       "series": "KXETH15M",
-      "ticker": "KXETH15M-26DEC070315-15",
+      "ticker": "KXETH15M-26DEC071700-00",
       "result": "yes",
-      "close_time_utc": "2026-12-07T08:15:00Z"
+      "close_time_utc": "2026-12-07T22:00:00Z"
     },
     {
       "series": "KXETH15M",
-      "ticker": "KXETH15M-26DEC070300-00",
-      "result": "yes",
-      "close_time_utc": "2026-12-07T08:00:00Z"
+      "ticker": "KXETH15M-26DEC071645-45",
+      "result": "no",
+      "close_time_utc": "2026-12-07T21:45:00Z"
     },
     {
       "series": "KXETH15M",
-      "ticker": "KXETH15M-26DEC070245-45",
-      "result": "no",
-      "close_time_utc": "2026-12-07T07:45:00Z"
+      "ticker": "KXETH15M-26DEC071630-30",
+      "result": "yes",
+      "close_time_utc": "2026-12-07T21:30:00Z"
     },
     {
       "series": "KXETH15M",
-      "ticker": "KXETH15M-26DEC070230-30",
+      "ticker": "KXETH15M-26DEC071615-15",
       "result": "no",
-      "close_time_utc": "2026-12-07T07:30:00Z"
+      "close_time_utc": "2026-12-07T21:15:00Z"
     },
     {
       "series": "KXETH15M",
-      "ticker": "KXETH15M-26DEC070215-15",
-      "result": "yes",
-      "close_time_utc": "2026-12-07T07:15:00Z"
+      "ticker": "KXETH15M-26DEC071600-00",
+      "result": "no",
+      "close_time_utc": "2026-12-07T21:00:00Z"
     },
     {
       "series": "KXETH15M",
-      "ticker": "KXETH15M-26DEC070200-00",
-      "result": "no",
-      "close_time_utc": "2026-12-07T07:00:00Z"
+      "ticker": "KXETH15M-26DEC071545-45",
+      "result": "yes",
+      "close_time_utc": "2026-12-07T20:45:00Z"
     },
     {
       "series": "KXETH15M",
-      "ticker": "KXETH15M-26DEC070145-45",
+      "ticker": "KXETH15M-26DEC071530-30",
       "result": "yes",
-      "close_time_utc": "2026-12-07T06:45:00Z"
+      "close_time_utc": "2026-12-07T20:30:00Z"
     },
     {
       "series": "KXSOL15M",
-      "ticker": "KXSOL15M-26DEC070430-30",
-      "result": "no",
-      "close_time_utc": "2026-12-07T09:30:00Z"
+      "ticker": "KXSOL15M-26DEC071815-15",
+      "result": "yes",
+      "close_time_utc": "2026-12-07T23:15:00Z"
     },
     {
       "series": "KXSOL15M",
-      "ticker": "KXSOL15M-26DEC070415-15",
-      "result": "yes",
-      "close_time_utc": "2026-12-07T09:15:00Z"
+      "ticker": "KXSOL15M-26DEC071800-00",
+      "result": "no",
+      "close_time_utc": "2026-12-07T23:00:00Z"
     },
     {
       "series": "KXSOL15M",
-      "ticker": "KXSOL15M-26DEC070400-00",
-      "result": "no",
-      "close_time_utc": "2026-12-07T09:00:00Z"
+      "ticker": "KXSOL15M-26DEC071745-45",
+      "result": "yes",
+      "close_time_utc": "2026-12-07T22:45:00Z"
     },
     {
       "series": "KXSOL15M",
-      "ticker": "KXSOL15M-26DEC070345-45",
-      "result": "yes",
-      "close_time_utc": "2026-12-07T08:45:00Z"
+      "ticker": "KXSOL15M-26DEC071730-30",
+      "result": "no",
+      "close_time_utc": "2026-12-07T22:30:00Z"
     },
     {
       "series": "KXSOL15M",
-      "ticker": "KXSOL15M-26DEC070330-30",
-      "result": "yes",
-      "close_time_utc": "2026-12-07T08:30:00Z"
+      "ticker": "KXSOL15M-26DEC071715-15",
+      "result": "no",
+      "close_time_utc": "2026-12-07T22:15:00Z"
     },
     {
       "series": "KXSOL15M",
-      "ticker": "KXSOL15M-26DEC070315-15",
+      "ticker": "KXSOL15M-26DEC071700-00",
       "result": "yes",
-      "close_time_utc": "2026-12-07T08:15:00Z"
+      "close_time_utc": "2026-12-07T22:00:00Z"
     },
     {
       "series": "KXSOL15M",
-      "ticker": "KXSOL15M-26DEC070300-00",
-      "result": "yes",
-      "close_time_utc": "2026-12-07T08:00:00Z"
+      "ticker": "KXSOL15M-26DEC071645-45",
+      "result": "no",
+      "close_time_utc": "2026-12-07T21:45:00Z"
     },
     {
       "series": "KXSOL15M",
-      "ticker": "KXSOL15M-26DEC070245-45",
-      "result": "no",
-      "close_time_utc": "2026-12-07T07:45:00Z"
+      "ticker": "KXSOL15M-26DEC071630-30",
+      "result": "yes",
+      "close_time_utc": "2026-12-07T21:30:00Z"
     },
     {
       "series": "KXSOL15M",
-      "ticker": "KXSOL15M-26DEC070230-30",
-      "result": "yes",
-      "close_time_utc": "2026-12-07T07:30:00Z"
+      "ticker": "KXSOL15M-26DEC071615-15",
+      "result": "no",
+      "close_time_utc": "2026-12-07T21:15:00Z"
     },
     {
       "series": "KXSOL15M",
-      "ticker": "KXSOL15M-26DEC070215-15",
+      "ticker": "KXSOL15M-26DEC071600-00",
       "result": "yes",
-      "close_time_utc": "2026-12-07T07:15:00Z"
+      "close_time_utc": "2026-12-07T21:00:00Z"
     },
     {
       "series": "KXSOL15M",
-      "ticker": "KXSOL15M-26DEC070200-00",
-      "result": "no",
-      "close_time_utc": "2026-12-07T07:00:00Z"
+      "ticker": "KXSOL15M-26DEC071545-45",
+      "result": "yes",
+      "close_time_utc": "2026-12-07T20:45:00Z"
     },
     {
       "series": "KXSOL15M",
-      "ticker": "KXSOL15M-26DEC070145-45",
-      "result": "yes",
-      "close_time_utc": "2026-12-07T06:45:00Z"
+      "ticker": "KXSOL15M-26DEC071530-30",
+      "result": "no",
+      "close_time_utc": "2026-12-07T20:30:00Z"
     },
     {
       "series": "KXXRP15M",
-      "ticker": "KXXRP15M-26DEC070430-30",
+      "ticker": "KXXRP15M-26DEC071815-15",
       "result": "yes",
-      "close_time_utc": "2026-12-07T09:30:00Z"
+      "close_time_utc": "2026-12-07T23:15:00Z"
     },
     {
       "series": "KXXRP15M",
-      "ticker": "KXXRP15M-26DEC070415-15",
+      "ticker": "KXXRP15M-26DEC071800-00",
       "result": "no",
-      "close_time_utc": "2026-12-07T09:15:00Z"
+      "close_time_utc": "2026-12-07T23:00:00Z"
     },
     {
       "series": "KXXRP15M",
-      "ticker": "KXXRP15M-26DEC070400-00",
+      "ticker": "KXXRP15M-26DEC071745-45",
       "result": "yes",
-      "close_time_utc": "2026-12-07T09:00:00Z"
+      "close_time_utc": "2026-12-07T22:45:00Z"
     },
     {
       "series": "KXXRP15M",
-      "ticker": "KXXRP15M-26DEC070345-45",
+      "ticker": "KXXRP15M-26DEC071730-30",
       "result": "yes",
-      "close_time_utc": "2026-12-07T08:45:00Z"
+      "close_time_utc": "2026-12-07T22:30:00Z"
     },
     {
       "series": "KXXRP15M",
-      "ticker": "KXXRP15M-26DEC070330-30",
-      "result": "yes",
-      "close_time_utc": "2026-12-07T08:30:00Z"
+      "ticker": "KXXRP15M-26DEC071715-15",
+      "result": "no",
+      "close_time_utc": "2026-12-07T22:15:00Z"
     },
     {
       "series": "KXXRP15M",
-      "ticker": "KXXRP15M-26DEC070315-15",
+      "ticker": "KXXRP15M-26DEC071700-00",
       "result": "yes",
-      "close_time_utc": "2026-12-07T08:15:00Z"
+      "close_time_utc": "2026-12-07T22:00:00Z"
     },
     {
       "series": "KXXRP15M",
-      "ticker": "KXXRP15M-26DEC070300-00",
+      "ticker": "KXXRP15M-26DEC071645-45",
       "result": "no",
-      "close_time_utc": "2026-12-07T08:00:00Z"
+      "close_time_utc": "2026-12-07T21:45:00Z"
     },
     {
       "series": "KXXRP15M",
-      "ticker": "KXXRP15M-26DEC070245-45",
-      "result": "no",
-      "close_time_utc": "2026-12-07T07:45:00Z"
+      "ticker": "KXXRP15M-26DEC071630-30",
+      "result": "yes",
+      "close_time_utc": "2026-12-07T21:30:00Z"
     },
     {
       "series": "KXXRP15M",
-      "ticker": "KXXRP15M-26DEC070230-30",
+      "ticker": "KXXRP15M-26DEC071615-15",
       "result": "no",
-      "close_time_utc": "2026-12-07T07:30:00Z"
+      "close_time_utc": "2026-12-07T21:15:00Z"
     },
     {
       "series": "KXXRP15M",
-      "ticker": "KXXRP15M-26DEC070215-15",
+      "ticker": "KXXRP15M-26DEC071600-00",
       "result": "yes",
-      "close_time_utc": "2026-12-07T07:15:00Z"
+      "close_time_utc": "2026-12-07T21:00:00Z"
     },
     {
       "series": "KXXRP15M",
-      "ticker": "KXXRP15M-26DEC070200-00",
-      "result": "no",
-      "close_time_utc": "2026-12-07T07:00:00Z"
+      "ticker": "KXXRP15M-26DEC071545-45",
+      "result": "yes",
+      "close_time_utc": "2026-12-07T20:45:00Z"
     },
     {
       "series": "KXXRP15M",
-      "ticker": "KXXRP15M-26DEC070145-45",
+      "ticker": "KXXRP15M-26DEC071530-30",
       "result": "yes",
-      "close_time_utc": "2026-12-07T06:45:00Z"
+      "close_time_utc": "2026-12-07T20:30:00Z"
     },
     {
       "series": "KXDOGE15M",
-      "ticker": "KXDOGE15M-26DEC070430-30",
-      "result": "no",
-      "close_time_utc": "2026-12-07T09:30:00Z"
+      "ticker": "KXDOGE15M-26DEC071815-15",
+      "result": "yes",
+      "close_time_utc": "2026-12-07T23:15:00Z"
     },
     {
       "series": "KXDOGE15M",
-      "ticker": "KXDOGE15M-26DEC070415-15",
+      "ticker": "KXDOGE15M-26DEC071800-00",
       "result": "no",
-      "close_time_utc": "2026-12-07T09:15:00Z"
+      "close_time_utc": "2026-12-07T23:00:00Z"
     },
     {
       "series": "KXDOGE15M",
-      "ticker": "KXDOGE15M-26DEC070400-00",
+      "ticker": "KXDOGE15M-26DEC071745-45",
       "result": "yes",
-      "close_time_utc": "2026-12-07T09:00:00Z"
+      "close_time_utc": "2026-12-07T22:45:00Z"
     },
     {
       "series": "KXDOGE15M",
-      "ticker": "KXDOGE15M-26DEC070345-45",
+      "ticker": "KXDOGE15M-26DEC071730-30",
       "result": "yes",
-      "close_time_utc": "2026-12-07T08:45:00Z"
+      "close_time_utc": "2026-12-07T22:30:00Z"
     },
     {
       "series": "KXDOGE15M",
-      "ticker": "KXDOGE15M-26DEC070330-30",
-      "result": "yes",
-      "close_time_utc": "2026-12-07T08:30:00Z"
+      "ticker": "KXDOGE15M-26DEC071715-15",
+      "result": "no",
+      "close_time_utc": "2026-12-07T22:15:00Z"
     },
     {
       "series": "KXDOGE15M",
-      "ticker": "KXDOGE15M-26DEC070315-15",
+      "ticker": "KXDOGE15M-26DEC071700-00",
       "result": "yes",
-      "close_time_utc": "2026-12-07T08:15:00Z"
+      "close_time_utc": "2026-12-07T22:00:00Z"
     },
     {
       "series": "KXDOGE15M",
-      "ticker": "KXDOGE15M-26DEC070300-00",
-      "result": "yes",
-      "close_time_utc": "2026-12-07T08:00:00Z"
+      "ticker": "KXDOGE15M-26DEC071645-45",
+      "result": "no",
+      "close_time_utc": "2026-12-07T21:45:00Z"
     },
     {
       "series": "KXDOGE15M",
-      "ticker": "KXDOGE15M-26DEC070245-45",
-      "result": "no",
-      "close_time_utc": "2026-12-07T07:45:00Z"
+      "ticker": "KXDOGE15M-26DEC071630-30",
+      "result": "yes",
+      "close_time_utc": "2026-12-07T21:30:00Z"
     },
     {
       "series": "KXDOGE15M",
-      "ticker": "KXDOGE15M-26DEC070230-30",
-      "result": "yes",
-      "close_time_utc": "2026-12-07T07:30:00Z"
+      "ticker": "KXDOGE15M-26DEC071615-15",
+      "result": "no",
+      "close_time_utc": "2026-12-07T21:15:00Z"
     },
     {
       "series": "KXDOGE15M",
-      "ticker": "KXDOGE15M-26DEC070215-15",
+      "ticker": "KXDOGE15M-26DEC071600-00",
       "result": "yes",
-      "close_time_utc": "2026-12-07T07:15:00Z"
+      "close_time_utc": "2026-12-07T21:00:00Z"
     },
     {
       "series": "KXDOGE15M",
-      "ticker": "KXDOGE15M-26DEC070200-00",
+      "ticker": "KXDOGE15M-26DEC071545-45",
       "result": "no",
-      "close_time_utc": "2026-12-07T07:00:00Z"
+      "close_time_utc": "2026-12-07T20:45:00Z"
     },
     {
       "series": "KXDOGE15M",
-      "ticker": "KXDOGE15M-26DEC070145-45",
-      "result": "yes",
-      "close_time_utc": "2026-12-07T06:45:00Z"
+      "ticker": "KXDOGE15M-26DEC071530-30",
+      "result": "no",
+      "close_time_utc": "2026-12-07T20:30:00Z"
     },
     {
       "series": "KXBNB15M",
-      "ticker": "KXBNB15M-26DEC070430-30",
-      "result": "no",
-      "close_time_utc": "2026-12-07T09:30:00Z"
+      "ticker": "KXBNB15M-26DEC071815-15",
+      "result": "yes",
+      "close_time_utc": "2026-12-07T23:15:00Z"
     },
     {
       "series": "KXBNB15M",
-      "ticker": "KXBNB15M-26DEC070415-15",
-      "result": "yes",
-      "close_time_utc": "2026-12-07T09:15:00Z"
+      "ticker": "KXBNB15M-26DEC071800-00",
+      "result": "no",
+      "close_time_utc": "2026-12-07T23:00:00Z"
     },
     {
       "series": "KXBNB15M",
-      "ticker": "KXBNB15M-26DEC070400-00",
-      "result": "no",
-      "close_time_utc": "2026-12-07T09:00:00Z"
+      "ticker": "KXBNB15M-26DEC071745-45",
+      "result": "yes",
+      "close_time_utc": "2026-12-07T22:45:00Z"
     },
     {
       "series": "KXBNB15M",
-      "ticker": "KXBNB15M-26DEC070345-45",
+      "ticker": "KXBNB15M-26DEC071730-30",
       "result": "yes",
-      "close_time_utc": "2026-12-07T08:45:00Z"
+      "close_time_utc": "2026-12-07T22:30:00Z"
     },
     {
       "series": "KXBNB15M",
-      "ticker": "KXBNB15M-26DEC070330-30",
-      "result": "yes",
-      "close_time_utc": "2026-12-07T08:30:00Z"
+      "ticker": "KXBNB15M-26DEC071715-15",
+      "result": "no",
+      "close_time_utc": "2026-12-07T22:15:00Z"
     },
     {
       "series": "KXBNB15M",
-      "ticker": "KXBNB15M-26DEC070315-15",
+      "ticker": "KXBNB15M-26DEC071700-00",
       "result": "yes",
-      "close_time_utc": "2026-12-07T08:15:00Z"
+      "close_time_utc": "2026-12-07T22:00:00Z"
     },
     {
       "series": "KXBNB15M",
-      "ticker": "KXBNB15M-26DEC070300-00",
-      "result": "yes",
-      "close_time_utc": "2026-12-07T08:00:00Z"
+      "ticker": "KXBNB15M-26DEC071645-45",
+      "result": "no",
+      "close_time_utc": "2026-12-07T21:45:00Z"
     },
     {
       "series": "KXBNB15M",
-      "ticker": "KXBNB15M-26DEC070245-45",
-      "result": "no",
-      "close_time_utc": "2026-12-07T07:45:00Z"
+      "ticker": "KXBNB15M-26DEC071630-30",
+      "result": "yes",
+      "close_time_utc": "2026-12-07T21:30:00Z"
     },
     {
       "series": "KXBNB15M",
-      "ticker": "KXBNB15M-26DEC070230-30",
+      "ticker": "KXBNB15M-26DEC071615-15",
       "result": "no",
-      "close_time_utc": "2026-12-07T07:30:00Z"
+      "close_time_utc": "2026-12-07T21:15:00Z"
     },
     {
       "series": "KXBNB15M",
-      "ticker": "KXBNB15M-26DEC070215-15",
+      "ticker": "KXBNB15M-26DEC071600-00",
       "result": "yes",
-      "close_time_utc": "2026-12-07T07:15:00Z"
+      "close_time_utc": "2026-12-07T21:00:00Z"
     },
     {
       "series": "KXBNB15M",
-      "ticker": "KXBNB15M-26DEC070200-00",
-      "result": "no",
-      "close_time_utc": "2026-12-07T07:00:00Z"
+      "ticker": "KXBNB15M-26DEC071545-45",
+      "result": "yes",
+      "close_time_utc": "2026-12-07T20:45:00Z"
     },
     {
       "series": "KXBNB15M",
-      "ticker": "KXBNB15M-26DEC070145-45",
-      "result": "yes",
-      "close_time_utc": "2026-12-07T06:45:00Z"
+      "ticker": "KXBNB15M-26DEC071530-30",
+      "result": "no",
+      "close_time_utc": "2026-12-07T20:30:00Z"
     },
     {
       "series": "KXZEC15M",
-      "ticker": "KXZEC15M-26DEC070430-30",
-      "result": "yes",
-      "close_time_utc": "2026-12-07T09:30:00Z"
+      "ticker": "KXZEC15M-26DEC071815-15",
+      "result": "no",
+      "close_time_utc": "2026-12-07T23:15:00Z"
     },
     {
       "series": "KXZEC15M",
-      "ticker": "KXZEC15M-26DEC070415-15",
+      "ticker": "KXZEC15M-26DEC071800-00",
       "result": "no",
-      "close_time_utc": "2026-12-07T09:15:00Z"
+      "close_time_utc": "2026-12-07T23:00:00Z"
     },
     {
       "series": "KXZEC15M",
-      "ticker": "KXZEC15M-26DEC070400-00",
+      "ticker": "KXZEC15M-26DEC071745-45",
       "result": "yes",
-      "close_time_utc": "2026-12-07T09:00:00Z"
+      "close_time_utc": "2026-12-07T22:45:00Z"
     },
     {
       "series": "KXZEC15M",
-      "ticker": "KXZEC15M-26DEC070345-45",
+      "ticker": "KXZEC15M-26DEC071730-30",
       "result": "yes",
-      "close_time_utc": "2026-12-07T08:45:00Z"
+      "close_time_utc": "2026-12-07T22:30:00Z"
     },
     {
       "series": "KXZEC15M",
-      "ticker": "KXZEC15M-26DEC070330-30",
+      "ticker": "KXZEC15M-26DEC071715-15",
       "result": "yes",
-      "close_time_utc": "2026-12-07T08:30:00Z"
+      "close_time_utc": "2026-12-07T22:15:00Z"
     },
     {
       "series": "KXZEC15M",
-      "ticker": "KXZEC15M-26DEC070315-15",
+      "ticker": "KXZEC15M-26DEC071700-00",
       "result": "yes",
-      "close_time_utc": "2026-12-07T08:15:00Z"
+      "close_time_utc": "2026-12-07T22:00:00Z"
     },
     {
       "series": "KXZEC15M",
-      "ticker": "KXZEC15M-26DEC070300-00",
-      "result": "yes",
-      "close_time_utc": "2026-12-07T08:00:00Z"
+      "ticker": "KXZEC15M-26DEC071645-45",
+      "result": "no",
+      "close_time_utc": "2026-12-07T21:45:00Z"
     },
     {
       "series": "KXZEC15M",
-      "ticker": "KXZEC15M-26DEC070245-45",
-      "result": "no",
-      "close_time_utc": "2026-12-07T07:45:00Z"
+      "ticker": "KXZEC15M-26DEC071630-30",
+      "result": "yes",
+      "close_time_utc": "2026-12-07T21:30:00Z"
     },
     {
       "series": "KXZEC15M",
-      "ticker": "KXZEC15M-26DEC070230-30",
-      "result": "no",
-      "close_time_utc": "2026-12-07T07:30:00Z"
+      "ticker": "KXZEC15M-26DEC071615-15",
+      "result": "yes",
+      "close_time_utc": "2026-12-07T21:15:00Z"
     },
     {
       "series": "KXZEC15M",
-      "ticker": "KXZEC15M-26DEC070215-15",
+      "ticker": "KXZEC15M-26DEC071600-00",
       "result": "yes",
-      "close_time_utc": "2026-12-07T07:15:00Z"
+      "close_time_utc": "2026-12-07T21:00:00Z"
     },
     {
       "series": "KXZEC15M",
-      "ticker": "KXZEC15M-26DEC070200-00",
-      "result": "no",
-      "close_time_utc": "2026-12-07T07:00:00Z"
+      "ticker": "KXZEC15M-26DEC071545-45",
+      "result": "yes",
+      "close_time_utc": "2026-12-07T20:45:00Z"
     },
     {
       "series": "KXZEC15M",
-      "ticker": "KXZEC15M-26DEC070145-45",
-      "result": "yes",
-      "close_time_utc": "2026-12-07T06:45:00Z"
+      "ticker": "KXZEC15M-26DEC071530-30",
+      "result": "no",
+      "close_time_utc": "2026-12-07T20:30:00Z"
     },
     {
       "series": "KXNEAR15M",
-      "ticker": "KXNEAR15M-26DEC070430-30",
+      "ticker": "KXNEAR15M-26DEC071815-15",
       "result": "yes",
-      "close_time_utc": "2026-12-07T09:30:00Z"
+      "close_time_utc": "2026-12-07T23:15:00Z"
     },
     {
       "series": "KXNEAR15M",
-      "ticker": "KXNEAR15M-26DEC070415-15",
+      "ticker": "KXNEAR15M-26DEC071800-00",
       "result": "no",
-      "close_time_utc": "2026-12-07T09:15:00Z"
+      "close_time_utc": "2026-12-07T23:00:00Z"
     },
     {
       "series": "KXNEAR15M",
-      "ticker": "KXNEAR15M-26DEC070400-00",
-      "result": "no",
-      "close_time_utc": "2026-12-07T09:00:00Z"
+      "ticker": "KXNEAR15M-26DEC071745-45",
+      "result": "yes",
+      "close_time_utc": "2026-12-07T22:45:00Z"
     },
     {
       "series": "KXNEAR15M",
-      "ticker": "KXNEAR15M-26DEC070345-45",
+      "ticker": "KXNEAR15M-26DEC071730-30",
       "result": "no",
-      "close_time_utc": "2026-12-07T08:45:00Z"
+      "close_time_utc": "2026-12-07T22:30:00Z"
     },
     {
       "series": "KXNEAR15M",
-      "ticker": "KXNEAR15M-26DEC070330-30",
+      "ticker": "KXNEAR15M-26DEC071715-15",
       "result": "yes",
-      "close_time_utc": "2026-12-07T08:30:00Z"
+      "close_time_utc": "2026-12-07T22:15:00Z"
     },
     {
       "series": "KXNEAR15M",
-      "ticker": "KXNEAR15M-26DEC070315-15",
+      "ticker": "KXNEAR15M-26DEC071700-00",
       "result": "yes",
-      "close_time_utc": "2026-12-07T08:15:00Z"
+      "close_time_utc": "2026-12-07T22:00:00Z"
     },
     {
       "series": "KXNEAR15M",
-      "ticker": "KXNEAR15M-26DEC070300-00",
-      "result": "yes",
-      "close_time_utc": "2026-12-07T08:00:00Z"
+      "ticker": "KXNEAR15M-26DEC071645-45",
+      "result": "no",
+      "close_time_utc": "2026-12-07T21:45:00Z"
     },
     {
       "series": "KXNEAR15M",
-      "ticker": "KXNEAR15M-26DEC070245-45",
-      "result": "no",
-      "close_time_utc": "2026-12-07T07:45:00Z"
+      "ticker": "KXNEAR15M-26DEC071630-30",
+      "result": "yes",
+      "close_time_utc": "2026-12-07T21:30:00Z"
     },
     {
       "series": "KXNEAR15M",
-      "ticker": "KXNEAR15M-26DEC070230-30",
+      "ticker": "KXNEAR15M-26DEC071615-15",
       "result": "no",
-      "close_time_utc": "2026-12-07T07:30:00Z"
+      "close_time_utc": "2026-12-07T21:15:00Z"
     },
     {
       "series": "KXNEAR15M",
-      "ticker": "KXNEAR15M-26DEC070215-15",
+      "ticker": "KXNEAR15M-26DEC071600-00",
       "result": "yes",
-      "close_time_utc": "2026-12-07T07:15:00Z"
+      "close_time_utc": "2026-12-07T21:00:00Z"
     },
     {
       "series": "KXNEAR15M",
-      "ticker": "KXNEAR15M-26DEC070200-00",
+      "ticker": "KXNEAR15M-26DEC071545-45",
       "result": "no",
-      "close_time_utc": "2026-12-07T07:00:00Z"
+      "close_time_utc": "2026-12-07T20:45:00Z"
     },
     {
       "series": "KXNEAR15M",
-      "ticker": "KXNEAR15M-26DEC070145-45",
+      "ticker": "KXNEAR15M-26DEC071530-30",
       "result": "yes",
-      "close_time_utc": "2026-12-07T06:45:00Z"
+      "close_time_utc": "2026-12-07T20:30:00Z"
     },
     {
       "series": "KXHYPE15M",
-      "ticker": "KXHYPE15M-26DEC070430-30",
+      "ticker": "KXHYPE15M-26DEC071815-15",
+      "result": "yes",
+      "close_time_utc": "2026-12-07T23:15:00Z"
+    },
+    {
+      "series": "KXHYPE15M",
+      "ticker": "KXHYPE15M-26DEC071800-00",
       "result": "no",
-      "close_time_utc": "2026-12-07T09:30:00Z"
+      "close_time_utc": "2026-12-07T23:00:00Z"
     },
     {
       "series": "KXHYPE15M",
-      "ticker": "KXHYPE15M-26DEC070415-15",
+      "ticker": "KXHYPE15M-26DEC071745-45",
+      "result": "yes",
+      "close_time_utc": "2026-12-07T22:45:00Z"
+    },
+    {
+      "series": "KXHYPE15M",
+      "ticker": "KXHYPE15M-26DEC071730-30",
       "result": "no",
-      "close_time_utc": "2026-12-07T09:15:00Z"
+      "close_time_utc": "2026-12-07T22:30:00Z"
     },
     {
       "series": "KXHYPE15M",
-      "ticker": "KXHYPE15M-26DEC070400-00",
-      "result": "yes",
-      "close_time_utc": "2026-12-07T09:00:00Z"
-    },
-    {
-      "series": "KXHYPE15M",
-      "ticker": "KXHYPE15M-26DEC070345-45",
+      "ticker": "KXHYPE15M-26DEC071715-15",
       "result": "no",
-      "close_time_utc": "2026-12-07T08:45:00Z"
+      "close_time_utc": "2026-12-07T22:15:00Z"
     },
     {
       "series": "KXHYPE15M",
-      "ticker": "KXHYPE15M-26DEC070330-30",
+      "ticker": "KXHYPE15M-26DEC071700-00",
       "result": "yes",
-      "close_time_utc": "2026-12-07T08:30:00Z"
+      "close_time_utc": "2026-12-07T22:00:00Z"
     },
     {
       "series": "KXHYPE15M",
-      "ticker": "KXHYPE15M-26DEC070315-15",
-      "result": "yes",
-      "close_time_utc": "2026-12-07T08:15:00Z"
-    },
-    {
-      "series": "KXHYPE15M",
-      "ticker": "KXHYPE15M-26DEC070300-00",
-      "result": "yes",
-      "close_time_utc": "2026-12-07T08:00:00Z"
-    },
-    {
-      "series": "KXHYPE15M",
-      "ticker": "KXHYPE15M-26DEC070245-45",
+      "ticker": "KXHYPE15M-26DEC071645-45",
       "result": "no",
-      "close_time_utc": "2026-12-07T07:45:00Z"
+      "close_time_utc": "2026-12-07T21:45:00Z"
     },
     {
       "series": "KXHYPE15M",
-      "ticker": "KXHYPE15M-26DEC070230-30",
-      "result": "no",
-      "close_time_utc": "2026-12-07T07:30:00Z"
-    },
-    {
-      "series": "KXHYPE15M",
-      "ticker": "KXHYPE15M-26DEC070215-15",
+      "ticker": "KXHYPE15M-26DEC071630-30",
       "result": "yes",
-      "close_time_utc": "2026-12-07T07:15:00Z"
+      "close_time_utc": "2026-12-07T21:30:00Z"
     },
     {
       "series": "KXHYPE15M",
-      "ticker": "KXHYPE15M-26DEC070200-00",
-      "result": "no",
-      "close_time_utc": "2026-12-07T07:00:00Z"
-    },
-    {
-      "series": "KXHYPE15M",
-      "ticker": "KXHYPE15M-26DEC070145-45",
+      "ticker": "KXHYPE15M-26DEC071615-15",
       "result": "yes",
-      "close_time_utc": "2026-12-07T06:45:00Z"
+      "close_time_utc": "2026-12-07T21:15:00Z"
+    },
+    {
+      "series": "KXHYPE15M",
+      "ticker": "KXHYPE15M-26DEC071600-00",
+      "result": "yes",
+      "close_time_utc": "2026-12-07T21:00:00Z"
+    },
+    {
+      "series": "KXHYPE15M",
+      "ticker": "KXHYPE15M-26DEC071545-45",
+      "result": "yes",
+      "close_time_utc": "2026-12-07T20:45:00Z"
+    },
+    {
+      "series": "KXHYPE15M",
+      "ticker": "KXHYPE15M-26DEC071530-30",
+      "result": "no",
+      "close_time_utc": "2026-12-07T20:30:00Z"
     }
   ],
   "errors": {}
