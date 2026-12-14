@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-14T04:33:59Z",
+  "updated_at": "2026-12-14T21:30:16Z",
   "fee_edge_cents": 4,
   "note": "DEMONSTRATION, not a signal. No money is involved. Small samples are noise. The 946-window backtest is the real grade: the fair-value model lost -$1.44 over 270 trades (t=-0.21). This board exists so you can watch the model, not to find an edge.",
   "n_picks": 1014,
-  "n_settled": 1012,
-  "wins": 390,
-  "win_rate": 0.3854,
-  "pnl_cents": 258.0,
+  "n_settled": 1014,
+  "wins": 392,
+  "win_rate": 0.3866,
+  "pnl_cents": 340.0,
   "recent": [
     {
       "coin": "ZEC",
@@ -14,7 +14,7 @@
       "lean": "no_lean",
       "model_p": 0.2623,
       "market_mid_cents": 27.5,
-      "outcome": null,
+      "outcome": "na",
       "pnl_cents": null,
       "recorded_at": "2026-12-14T04:33:59Z"
     },
@@ -24,7 +24,7 @@
       "lean": "no_lean",
       "model_p": 0.1934,
       "market_mid_cents": 22.5,
-      "outcome": null,
+      "outcome": "na",
       "pnl_cents": null,
       "recorded_at": "2026-12-14T04:33:59Z"
     },
@@ -34,8 +34,8 @@
       "lean": "over",
       "model_p": 0.424,
       "market_mid_cents": 36.5,
-      "outcome": null,
-      "pnl_cents": null,
+      "outcome": "win",
+      "pnl_cents": 61.0,
       "recorded_at": "2026-12-14T04:33:59Z"
     },
     {
@@ -44,7 +44,7 @@
       "lean": "no_lean",
       "model_p": 0.4324,
       "market_mid_cents": 39.5,
-      "outcome": null,
+      "outcome": "na",
       "pnl_cents": null,
       "recorded_at": "2026-12-14T04:33:59Z"
     },
@@ -54,7 +54,7 @@
       "lean": "no_lean",
       "model_p": 0.4942,
       "market_mid_cents": 52.5,
-      "outcome": null,
+      "outcome": "na",
       "pnl_cents": null,
       "recorded_at": "2026-12-14T04:33:59Z"
     },
@@ -64,8 +64,8 @@
       "lean": "under",
       "model_p": 0.1749,
       "market_mid_cents": 23.5,
-      "outcome": null,
-      "pnl_cents": null,
+      "outcome": "win",
+      "pnl_cents": 21.0,
       "recorded_at": "2026-12-14T04:33:59Z"
     },
     {
@@ -74,7 +74,7 @@
       "lean": "no_lean",
       "model_p": 0.1779,
       "market_mid_cents": 21.5,
-      "outcome": null,
+      "outcome": "na",
       "pnl_cents": null,
       "recorded_at": "2026-12-14T04:33:59Z"
     },
