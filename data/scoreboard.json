@@ -1,20 +1,90 @@
 {
-  "updated_at": "2026-12-20T20:42:36Z",
+  "updated_at": "2026-12-20T23:52:35Z",
   "fee_edge_cents": 4,
   "note": "DEMONSTRATION, not a signal. No money is involved. Small samples are noise. The 946-window backtest is the real grade: the fair-value model lost -$1.44 over 270 trades (t=-0.21). This board exists so you can watch the model, not to find an edge.",
-  "n_picks": 1098,
-  "n_settled": 1094,
-  "wins": 423,
-  "win_rate": 0.3867,
-  "pnl_cents": 582.9,
+  "n_picks": 1104,
+  "n_settled": 1098,
+  "wins": 425,
+  "win_rate": 0.3871,
+  "pnl_cents": 586.2,
   "recent": [
+    {
+      "coin": "ZEC",
+      "ticker": "KXZEC15M-26DEC201900-00",
+      "lean": "no_lean",
+      "model_p": 0.9212,
+      "market_mid_cents": 92.5,
+      "outcome": null,
+      "pnl_cents": null,
+      "recorded_at": "2026-12-20T23:52:35Z"
+    },
+    {
+      "coin": "BNB",
+      "ticker": "KXBNB15M-26DEC201900-00",
+      "lean": "under",
+      "model_p": 0.6283,
+      "market_mid_cents": 73.5,
+      "outcome": null,
+      "pnl_cents": null,
+      "recorded_at": "2026-12-20T23:52:35Z"
+    },
+    {
+      "coin": "DOGE",
+      "ticker": "KXDOGE15M-26DEC201900-00",
+      "lean": "under",
+      "model_p": 0.7504,
+      "market_mid_cents": 87.5,
+      "outcome": null,
+      "pnl_cents": null,
+      "recorded_at": "2026-12-20T23:52:35Z"
+    },
+    {
+      "coin": "XRP",
+      "ticker": "KXXRP15M-26DEC201900-00",
+      "lean": "under",
+      "model_p": 0.735,
+      "market_mid_cents": 79.5,
+      "outcome": null,
+      "pnl_cents": null,
+      "recorded_at": "2026-12-20T23:52:35Z"
+    },
+    {
+      "coin": "SOL",
+      "ticker": "KXSOL15M-26DEC201900-00",
+      "lean": "over",
+      "model_p": 0.8664,
+      "market_mid_cents": 77.5,
+      "outcome": null,
+      "pnl_cents": null,
+      "recorded_at": "2026-12-20T23:52:35Z"
+    },
+    {
+      "coin": "ETH",
+      "ticker": "KXETH15M-26DEC201900-00",
+      "lean": "over",
+      "model_p": 0.672,
+      "market_mid_cents": 60.5,
+      "outcome": null,
+      "pnl_cents": null,
+      "recorded_at": "2026-12-20T23:52:35Z"
+    },
+    {
+      "coin": "BTC",
+      "ticker": "KXBTC15M-26DEC201900-00",
+      "lean": "over",
+      "model_p": 0.8194,
+      "market_mid_cents": 64.5,
+      "outcome": null,
+      "pnl_cents": null,
+      "recorded_at": "2026-12-20T23:52:35Z"
+    },
     {
       "coin": "ZEC",
       "ticker": "KXZEC15M-26DEC201545-45",
       "lean": "no_lean",
       "model_p": 0.9326,
       "market_mid_cents": 97.2,
-      "outcome": null,
+      "outcome": "na",
       "pnl_cents": null,
       "recorded_at": "2026-12-20T20:42:36Z"
     },
@@ -24,8 +94,8 @@
       "lean": "under",
       "model_p": 0.0729,
       "market_mid_cents": 12.5,
-      "outcome": null,
-      "pnl_cents": null,
+      "outcome": "win",
+      "pnl_cents": 11.0,
       "recorded_at": "2026-12-20T20:42:36Z"
     },
     {
@@ -34,8 +104,8 @@
       "lean": "over",
       "model_p": 0.2444,
       "market_mid_cents": 6.7,
-      "outcome": null,
-      "pnl_cents": null,
+      "outcome": "loss",
+      "pnl_cents": -7.7,
       "recorded_at": "2026-12-20T20:42:36Z"
     },
     {
@@ -44,8 +114,8 @@
       "lean": "over",
       "model_p": 0.1583,
       "market_mid_cents": 5.1,
-      "outcome": null,
-      "pnl_cents": null,
+      "outcome": "loss",
+      "pnl_cents": -6.2,
       "recorded_at": "2026-12-20T20:42:36Z"
     },
     {
@@ -54,7 +124,7 @@
       "lean": "no_lean",
       "model_p": 0.1997,
       "market_mid_cents": 17.5,
-      "outcome": null,
+      "outcome": "na",
       "pnl_cents": null,
       "recorded_at": "2026-12-20T20:42:36Z"
     },
@@ -64,7 +134,7 @@
       "lean": "no_lean",
       "model_p": 0.009,
       "market_mid_cents": 2.5,
-      "outcome": null,
+      "outcome": "na",
       "pnl_cents": null,
       "recorded_at": "2026-12-20T20:42:36Z"
     },
@@ -74,8 +144,8 @@
       "lean": "under",
       "model_p": 0.0216,
       "market_mid_cents": 7.2,
-      "outcome": null,
-      "pnl_cents": null,
+      "outcome": "win",
+      "pnl_cents": 6.2,
       "recorded_at": "2026-12-20T20:42:36Z"
     },
     {
@@ -137,76 +207,6 @@
       "outcome": "win",
       "pnl_cents": 59.0,
       "recorded_at": "2026-12-20T17:35:45Z"
-    },
-    {
-      "coin": "BTC",
-      "ticker": "KXBTC15M-26DEC201245-45",
-      "lean": "no_lean",
-      "model_p": 0.262,
-      "market_mid_cents": 29.5,
-      "outcome": "na",
-      "pnl_cents": null,
-      "recorded_at": "2026-12-20T17:35:45Z"
-    },
-    {
-      "coin": "ZEC",
-      "ticker": "KXZEC15M-26DEC200800-00",
-      "lean": "over",
-      "model_p": 0.3145,
-      "market_mid_cents": 26.5,
-      "outcome": "loss",
-      "pnl_cents": -29.0,
-      "recorded_at": "2026-12-20T12:55:20Z"
-    },
-    {
-      "coin": "BNB",
-      "ticker": "KXBNB15M-26DEC200800-00",
-      "lean": "no_lean",
-      "model_p": 0.2774,
-      "market_mid_cents": 28.5,
-      "outcome": "na",
-      "pnl_cents": null,
-      "recorded_at": "2026-12-20T12:55:20Z"
-    },
-    {
-      "coin": "DOGE",
-      "ticker": "KXDOGE15M-26DEC200800-00",
-      "lean": "over",
-      "model_p": 0.2246,
-      "market_mid_cents": 12.5,
-      "outcome": "loss",
-      "pnl_cents": -14.0,
-      "recorded_at": "2026-12-20T12:55:20Z"
-    },
-    {
-      "coin": "XRP",
-      "ticker": "KXXRP15M-26DEC200800-00",
-      "lean": "over",
-      "model_p": 0.4479,
-      "market_mid_cents": 26.5,
-      "outcome": "loss",
-      "pnl_cents": -29.0,
-      "recorded_at": "2026-12-20T12:55:20Z"
-    },
-    {
-      "coin": "SOL",
-      "ticker": "KXSOL15M-26DEC200800-00",
-      "lean": "no_lean",
-      "model_p": 0.356,
-      "market_mid_cents": 31.5,
-      "outcome": "na",
-      "pnl_cents": null,
-      "recorded_at": "2026-12-20T12:55:20Z"
-    },
-    {
-      "coin": "ETH",
-      "ticker": "KXETH15M-26DEC200800-00",
-      "lean": "under",
-      "model_p": 0.8543,
-      "market_mid_cents": 93.5,
-      "outcome": "loss",
-      "pnl_cents": -7.6,
-      "recorded_at": "2026-12-20T12:55:20Z"
     }
   ]
 }
