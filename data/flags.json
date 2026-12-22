@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-22T15:59:29Z",
+  "generated_at_utc": "2026-12-22T21:21:22Z",
   "source": "Kalshi public trade API (no auth), Coinbase Exchange spot (model input)",
   "model_note": "Fair-value model P(up)=Phi(ln(S/target)/(sigma*sqrt(tau))), zero drift; sigma frozen from Oct-2026 research. That model LOST money in testing (270 trades, -$1.44, t=-0.21). Shown for observation only, not a recommendation.",
   "detection_note": "Flags are observations only. The underlying model failed its pre-registered profitability test; flags are not recommendations and must not be presented as an edge.",
@@ -32,68 +32,5 @@
       "open_windows": 1
     }
   },
-  "flags": [
-    {
-      "ticker": "KXXRP15M-26DEC221100-00",
-      "series": "KXXRP15M",
-      "coin": "XRP",
-      "observed_at_utc": "2026-12-22T15:59:29Z",
-      "seconds_remaining": 31,
-      "target_price": 0.7448,
-      "spot_ref": 0.7442,
-      "market_mid_cents": 3.7,
-      "model_fair_cents": 10.7,
-      "type": "fast_price_move",
-      "move_cents": 26.8,
-      "trailing_sigma_cents": 10.99,
-      "threshold_cents": 21.98,
-      "sigmas": 2.44,
-      "observation": "Contract mid moved 26.8c within ~60 seconds vs a trailing 1-min sigma of 10.99c. Detection only."
-    },
-    {
-      "ticker": "KXDOGE15M-26DEC221100-00",
-      "series": "KXDOGE15M",
-      "coin": "DOGE",
-      "observed_at_utc": "2026-12-22T15:59:29Z",
-      "seconds_remaining": 31,
-      "target_price": 0.047616,
-      "spot_ref": 0.04765,
-      "market_mid_cents": 54.5,
-      "model_fair_cents": 84.5,
-      "type": "final_minutes_dislocation",
-      "dislocation_cents": -30.0,
-      "observation": "Market mid differs from model by -30.0c in the final 3 minutes. Detection only."
-    },
-    {
-      "ticker": "KXDOGE15M-26DEC221100-00",
-      "series": "KXDOGE15M",
-      "coin": "DOGE",
-      "observed_at_utc": "2026-12-22T15:59:29Z",
-      "seconds_remaining": 31,
-      "target_price": 0.047616,
-      "spot_ref": 0.04765,
-      "market_mid_cents": 54.5,
-      "model_fair_cents": 84.5,
-      "type": "fast_price_move",
-      "move_cents": 40.6,
-      "trailing_sigma_cents": 12.97,
-      "threshold_cents": 25.93,
-      "sigmas": 3.13,
-      "observation": "Contract mid moved 40.6c within ~60 seconds vs a trailing 1-min sigma of 12.97c. Detection only."
-    },
-    {
-      "ticker": "KXBNB15M-26DEC221100-00",
-      "series": "KXBNB15M",
-      "coin": "BNB",
-      "observed_at_utc": "2026-12-22T15:59:29Z",
-      "seconds_remaining": 31,
-      "target_price": 443.97,
-      "spot_ref": 443.58,
-      "market_mid_cents": 53.5,
-      "model_fair_cents": 3.9,
-      "type": "final_minutes_dislocation",
-      "dislocation_cents": 49.6,
-      "observation": "Market mid differs from model by 49.6c in the final 3 minutes. Detection only."
-    }
-  ]
+  "flags": []
 }
