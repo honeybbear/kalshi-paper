@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-22T21:21:22Z",
+  "generated_at_utc": "2026-12-23T01:29:47Z",
   "source": "Kalshi public trade API (no auth), Coinbase Exchange spot (model input)",
   "model_note": "Fair-value model P(up)=Phi(ln(S/target)/(sigma*sqrt(tau))), zero drift; sigma frozen from Oct-2026 research. That model LOST money in testing (270 trades, -$1.44, t=-0.21). Shown for observation only, not a recommendation.",
   "detection_note": "Flags are observations only. The underlying model failed its pre-registered profitability test; flags are not recommendations and must not be presented as an edge.",
@@ -32,5 +32,82 @@
       "open_windows": 1
     }
   },
-  "flags": []
+  "flags": [
+    {
+      "ticker": "KXSOL15M-26DEC222030-30",
+      "series": "KXSOL15M",
+      "coin": "SOL",
+      "observed_at_utc": "2026-12-23T01:29:47Z",
+      "seconds_remaining": 13,
+      "target_price": 59.0797,
+      "spot_ref": 59.09,
+      "market_mid_cents": 1.1,
+      "model_fair_cents": 69.9,
+      "type": "final_minutes_dislocation",
+      "dislocation_cents": -68.7,
+      "observation": "Market mid differs from model by -68.7c in the final 3 minutes. Detection only."
+    },
+    {
+      "ticker": "KXSOL15M-26DEC222030-30",
+      "series": "KXSOL15M",
+      "coin": "SOL",
+      "observed_at_utc": "2026-12-23T01:29:47Z",
+      "seconds_remaining": 13,
+      "target_price": 59.0797,
+      "spot_ref": 59.09,
+      "market_mid_cents": 1.1,
+      "model_fair_cents": 69.9,
+      "type": "fast_price_move",
+      "move_cents": 50.35,
+      "trailing_sigma_cents": 11.74,
+      "threshold_cents": 23.47,
+      "sigmas": 4.29,
+      "observation": "Contract mid moved 50.35c within ~60 seconds vs a trailing 1-min sigma of 11.74c. Detection only."
+    },
+    {
+      "ticker": "KXXRP15M-26DEC222030-30",
+      "series": "KXXRP15M",
+      "coin": "XRP",
+      "observed_at_utc": "2026-12-23T01:29:47Z",
+      "seconds_remaining": 13,
+      "target_price": 0.7689,
+      "spot_ref": 0.7691,
+      "market_mid_cents": 27.5,
+      "model_fair_cents": 73.3,
+      "type": "final_minutes_dislocation",
+      "dislocation_cents": -45.8,
+      "observation": "Market mid differs from model by -45.8c in the final 3 minutes. Detection only."
+    },
+    {
+      "ticker": "KXXRP15M-26DEC222030-30",
+      "series": "KXXRP15M",
+      "coin": "XRP",
+      "observed_at_utc": "2026-12-23T01:29:47Z",
+      "seconds_remaining": 13,
+      "target_price": 0.7689,
+      "spot_ref": 0.7691,
+      "market_mid_cents": 27.5,
+      "model_fair_cents": 73.3,
+      "type": "fast_price_move",
+      "move_cents": 51.0,
+      "trailing_sigma_cents": 7.53,
+      "threshold_cents": 15.06,
+      "sigmas": 6.77,
+      "observation": "Contract mid moved 51.0c within ~60 seconds vs a trailing 1-min sigma of 7.53c. Detection only."
+    },
+    {
+      "ticker": "KXZEC15M-26DEC222030-30",
+      "series": "KXZEC15M",
+      "coin": "ZEC",
+      "observed_at_utc": "2026-12-23T01:29:47Z",
+      "seconds_remaining": 13,
+      "target_price": 753.2953,
+      "spot_ref": 753.96,
+      "market_mid_cents": 22.5,
+      "model_fair_cents": 94.6,
+      "type": "final_minutes_dislocation",
+      "dislocation_cents": -72.1,
+      "observation": "Market mid differs from model by -72.1c in the final 3 minutes. Detection only."
+    }
+  ]
 }
