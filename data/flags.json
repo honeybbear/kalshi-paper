@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-26T20:23:52Z",
+  "generated_at_utc": "2026-12-26T23:51:14Z",
   "source": "Kalshi public trade API (no auth), Coinbase Exchange spot (model input)",
   "model_note": "Fair-value model P(up)=Phi(ln(S/target)/(sigma*sqrt(tau))), zero drift; sigma frozen from Oct-2026 research. That model LOST money in testing (270 trades, -$1.44, t=-0.21). Shown for observation only, not a recommendation.",
   "detection_note": "Flags are observations only. The underlying model failed its pre-registered profitability test; flags are not recommendations and must not be presented as an edge.",
@@ -32,40 +32,5 @@
       "open_windows": 1
     }
   },
-  "flags": [
-    {
-      "ticker": "KXXRP15M-26DEC261530-30",
-      "series": "KXXRP15M",
-      "coin": "XRP",
-      "observed_at_utc": "2026-12-26T20:23:52Z",
-      "seconds_remaining": 367,
-      "target_price": 0.8053,
-      "spot_ref": 0.8053,
-      "market_mid_cents": 62.5,
-      "model_fair_cents": 50.0,
-      "type": "fast_price_move",
-      "move_cents": 14.0,
-      "trailing_sigma_cents": 5.76,
-      "threshold_cents": 11.51,
-      "sigmas": 2.43,
-      "observation": "Contract mid moved 14.0c within ~60 seconds vs a trailing 1-min sigma of 5.76c. Detection only."
-    },
-    {
-      "ticker": "KXNEAR15M-26DEC261530-30",
-      "series": "KXNEAR15M",
-      "coin": "NEAR",
-      "observed_at_utc": "2026-12-26T20:23:52Z",
-      "seconds_remaining": 367,
-      "target_price": 2.227,
-      "spot_ref": 2.2272,
-      "market_mid_cents": 72.5,
-      "model_fair_cents": null,
-      "type": "fast_price_move",
-      "move_cents": 19.0,
-      "trailing_sigma_cents": 9.04,
-      "threshold_cents": 18.07,
-      "sigmas": 2.1,
-      "observation": "Contract mid moved 19.0c within ~60 seconds vs a trailing 1-min sigma of 9.04c. Detection only."
-    }
-  ]
+  "flags": []
 }
